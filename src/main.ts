@@ -55,6 +55,20 @@ Alpine.store("content", {
   // TODO: Populate this array from JSON
   projects: [
     {
+      name: 'Laser Clinics Australia Website',
+      description: 'Integrations for Laser Clinics using AWS serverless. Built in Typescript in Node. Integrations include calendar and booking data, payment processing, customer registration and product data for CRM',
+      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Frydedistrictmums.com.au%2Fdevelop%2Fwp-content%2Fuploads%2F2018%2F12%2FImage-37.jpg&f=1&nofb=1&ipt=59a2dc626fe2a78c9f3ef9b0fc25a825fa47fbfb8e110ef5542b8e9d5c9566ba',
+      url: 'https://www.laserclinics.com.au/',
+      stack: ['Typescript', 'NodeJS', 'AWS CDK', 'Nx']
+    },
+    {
+      name: 'Pheobe Digital Twin',
+      description: 'Collaborative planning and digitial twin web application built in collaboration with DSTG',
+      image: 'https://eborsystems.com/wp-content/uploads/2024/11/Phoebe-1.png',
+      url: 'https://eborsystems.com/our-work/',
+      stack: ['Java', 'Vue', 'MongoDB', 'Docker']
+    },
+    {
       name: 'Serverless AWS NodeJS Template',
       description: 'Template for creating serverless microservices in AWS using Node.',
       image: 'https://images.unsplash.com/photo-1667984390538-3dea7a3fe33d?q=80&w=2664&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
@@ -68,6 +82,7 @@ Alpine.store("content", {
       url: 'https://github.com/ryanrixxh/timestamper',
       stack: ['Rust', 'Typescript']
     },
+    
     {
       name: 'News Aggregation Server',
       description: 'ATOM Feed Database, Aggregation Server and Feed Converter',
