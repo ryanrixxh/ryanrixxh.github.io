@@ -57,7 +57,7 @@ Alpine.store("content", {
     {
       name: 'Laser Clinics Australia Website',
       description: 'Integrations for Laser Clinics using AWS serverless. Built in Typescript in Node. Integrations include calendar and booking data, payment processing, customer registration and product data for CRM',
-      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Frydedistrictmums.com.au%2Fdevelop%2Fwp-content%2Fuploads%2F2018%2F12%2FImage-37.jpg&f=1&nofb=1&ipt=59a2dc626fe2a78c9f3ef9b0fc25a825fa47fbfb8e110ef5542b8e9d5c9566ba',
+      image: 'https://a.storyblok.com/f/316988/2712x1806/ecfd6f0be6/book-in-a-complimentary-consultation.png/m/2000x0/filters:quality(75)/',
       url: 'https://www.laserclinics.com.au/',
       stack: ['Typescript', 'NodeJS', 'AWS CDK', 'Nx']
     },
