@@ -58,7 +58,7 @@ Alpine.store("content", {
       name: 'Laser Clinics Australia Website',
       description: 'Integrations for Laser Clinics using AWS serverless. Built in Typescript in Node. Integrations include calendar and booking data, payment processing, customer registration and product data for CRM',
       image: 'https://a.storyblok.com/f/316988/2712x1806/ecfd6f0be6/book-in-a-complimentary-consultation.png/m/2000x0/filters:quality(75)/',
-      url: 'https://aws.com',
+      url: 'https://www.bigcommerce.com.au/case-study/laser-clinics',
       stack: ['Typescript', 'NodeJS', 'AWS CDK', 'Nx']
     },
     {
@@ -82,7 +82,6 @@ Alpine.store("content", {
       url: 'https://github.com/ryanrixxh/timestamper',
       stack: ['Rust', 'Typescript']
     },
-
     {
       name: 'News Aggregation Server',
       description: 'ATOM Feed Database, Aggregation Server and Feed Converter',
